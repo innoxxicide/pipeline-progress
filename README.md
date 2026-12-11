@@ -19,6 +19,13 @@ claude plugin marketplace add innoxxicide/pipeline-progress
 claude plugin install pipeline-progress@pipeline-progress
 ```
 
+Если первая команда не смогла скачать репозиторий (например, нет SSH-ключа для GitHub), добавьте маркетплейс по HTTPS и повторите установку:
+
+```bash
+claude plugin marketplace add https://github.com/innoxxicide/pipeline-progress.git
+claude plugin install pipeline-progress@pipeline-progress
+```
+
 Плагин ставится для пользователя, то есть во все сессии. В новых сессиях полоса появится сама. В уже открытых сессиях наберите `/reload-plugins` или перезапустите их.
 
 Другие способы:
