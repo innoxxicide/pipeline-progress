@@ -1,0 +1,13 @@
+{
+  "name": "pipeline-progress",
+  "owner": { "name": "innoxxicide" },
+  "metadata": { "description": "Claude Code mod: pipeline progress bar above the prompt." },
+  "plugins": [
+    {
+      "name": "pipeline-progress",
+      "source": "./",
+      "description": "Progress bar above the prompt from the pipeline's status card: percent, stage, finish time and a 'waiting for you' mark",
+      "version": "0.1.1"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "pipeline-progress",
+  "version": "0.1.1",
+  "description": "Progress bar above the prompt from the pipeline's status card (<system temp>/claude_status/<session id>.md): percent, stage, finish time and a 'waiting for you' mark",
+  "types": "./types/index.d.ts"
+}
