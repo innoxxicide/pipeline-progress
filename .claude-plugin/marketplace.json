@@ -7,7 +7,7 @@
       "name": "pipeline-progress",
       "source": "./",
       "description": "Progress bar above the prompt from the pipeline's status card: percent, stage, finish time and a 'waiting for you' mark",
-      "version": "0.1.1"
+      "version": "0.1.2"
     }
   ]
 }

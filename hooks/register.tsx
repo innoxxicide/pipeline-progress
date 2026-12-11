@@ -11,7 +11,10 @@ const card = atom({ plugin: 'pipeline-progress', key: 'card' } as const, null)
 
 const POLL_MS = 3000
 const CELLS = 20
-const FILL = '#7c3aed'
+// Claude Desktop's own accent fill (`--cds-fill-accent`), as on the context ring:
+// blue-600 in the light theme, blue-300 in the dark one.
+const FILL_LIGHT = '#1757ac'
+const FILL_DARK = '#6aabf1'
 const FILL_WAITING = '#d97706'
 const TRACK = '#8b8b8b40'
 
@@ -65,8 +68,9 @@ function barSvg(pct: number, isWaiting: boolean): string {
 
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">` +
+    `<style>.f{fill:${FILL_LIGHT}}@media (prefers-color-scheme: dark){.f{fill:${FILL_DARK}}}.w{fill:${FILL_WAITING}}</style>` +
     `<rect width="${width}" height="${height}" rx="4" fill="${TRACK}"/>` +
-    (fill > 0 ? `<rect width="${fill}" height="${height}" rx="4" fill="${isWaiting ? FILL_WAITING : FILL}"/>` : '') +
+    (fill > 0 ? `<rect class="${isWaiting ? 'w' : 'f'}" width="${fill}" height="${height}" rx="4"/>` : '') +
     `</svg>`
   )
 }
